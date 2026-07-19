@@ -1,0 +1,38 @@
+body {
+  background-image: url("https://thumbs.dreamstime.com/b/soft-lavender-abstract-wallpaper-iphone-perfect-calming-peaceful-aesthetic-created-soothing-shades-textured-343262716.jpg");
+  background-size: cover;
+  background-repeat: no-repeat; 
+  background-attachment: fixed;
+}
+h1{
+font-weight: bold;
+animation: glow 2s infinite alternate;
+}
+@keyframes glow{
+  from
+  {
+    color:black;
+    text-shadow: 0 0 10px lavender;
+  }
+  to{
+    color: antiquewhite;
+    text-shadow: 0 0 20px #ff0fff;
+  }
+}
+
+h3{
+font-size: 20px;
+font-weight: bold;
+animation: glow 2s infinite alternate;
+}
+@keyframes glow{
+  from
+  {
+    color:black;
+    text-shadow: 0 0 10px lavender;
+  }
+  to{
+    color: antiquewhite;
+    text-shadow: 0 0 20px #ff0fff;
+  }
+}

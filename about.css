@@ -1,0 +1,17 @@
+ body {
+  background-image: url(https://i.pinimg.com/736x/f7/be/bd/f7bebdeabe65ee4ace4cddb234850bd2.jpg);
+  background-size: cover;
+  background-repeat: no-repeat; 
+  background-attachment: fixed;
+
+    transform-origin: 50% 50%;
+    transition: none;
+    cursor: default;
+    border-radius: 24px;
+    transform: scale(1);
+    width: 1013px;
+    height: 570px;
+}
+h2{
+  color:brown;
+}

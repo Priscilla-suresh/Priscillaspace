@@ -1,0 +1,69 @@
+.hero{
+  width:100%;
+  height: 100vh;
+  background-image: url("https://i.pinimg.com/736x/af/b8/d6/afb8d6d3991bd22aa270f419cad43e4d.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  display: flex;
+
+justify-content: content;
+align-items:center;
+}
+.overlay{
+
+  width: 100%;
+  height: 100vh;
+  background: rgba(0,0,0,0.2);
+
+  color:white;
+  display: flex;
+  flex-direction: column;
+  justify-content:flex-start;
+  align-items: center;
+  text-align: center;
+  padding-top:70px;
+
+}
+p{
+
+  width:60%;
+  font-size:20px;
+  line-height: 1.8;
+}
+h1{
+   color:chocolate;
+}
+
+blockquote{
+  color:saddlebrown;
+  
+}
+.menu{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+    margin-top:40px;
+}
+
+.card{
+    width:180px;
+    height:45px;
+    background:#b58b8b;
+    color:white;
+    text-decoration:none;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    border-radius:15px;
+    font-size:20px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:scale(1.08);
+    background:#9d7272;
+}
