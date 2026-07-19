@@ -67,3 +67,16 @@ blockquote{
     transform:scale(1.08);
     background:#9d7272;
 }
+h2{
+color:brown;
+animation: glow  2s infinite alternate;
+}
+@keyframes glow{
+  from
+  {
+    color:brown;
+  }
+  to{
+    color:rebeccapurple;
+  }
+}
