@@ -1,19 +1,8 @@
-
-
 body{
     background:#f5eee6;
     font-family:Arial;
     text-align:center;
     padding-top:70px;
-}
-
-.box{
-    width:450px;
-    margin:auto;
-    background:white;
-    padding:30px;
-    border-radius:15px;
-    box-shadow:0 0 10px gray;
 }
 
 button{
@@ -26,11 +15,9 @@ button{
     color:beige;
     cursor:pointer;
 }
-
 button:hover{
     background:#6d4c41;
 }
-
 #result{
     font-size:20px;
     font-weight:bold;

@@ -1,5 +1,5 @@
  body {
-  background-image: url(https://i.pinimg.com/1200x/21/67/81/216781cd73e711f637e5ddc28846305f.jpg);
+  background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmHxdafeHfsQ4zyaNZEN7exr_zEufa8ETHts87G4458w&s=10);
   background-size: cover;
   background-repeat: no-repeat; 
   background-attachment: fixed;
@@ -9,7 +9,6 @@ h1{
         color:chocolate;
         font-weight: bold;    
 }
-
 .card{
     width:180px;
     height:45px;
@@ -28,4 +27,18 @@ h1{
 .card:hover{
     transform:scale(1.08);
     background:#9d7272;
+}
+.home-btn{
+    display:inline-block;
+    margin-top:20px;
+    padding:10px 20px;
+    background:#8d6e63;
+    color:white;
+    border:none;
+    border-radius:20px;
+    cursor:pointer;
+}
+
+.home-btn:hover{
+    background:#6d4c41;
 }

@@ -36,3 +36,18 @@ animation: glow 2s infinite alternate;
     text-shadow: 0 0 20px #ff0fff;
   }
 }
+
+.home-btn{
+    display:inline-block;
+    margin-top:20px;
+    padding:10px 20px;
+    background:#8d6e63;
+    color:white;
+    border:none;
+    border-radius:20px;
+    cursor:pointer;
+}
+
+.home-btn:hover{
+    background:#6d4c41;
+}

@@ -115,8 +115,6 @@ else{
 document.querySelector(".box").innerHTML="<h1>🎉 Quiz Completed!</h1><h2>Thanks for visiting my website ❤️</h2>";
 
 }
-
-
 }
 showQuestion()
 

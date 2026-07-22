@@ -1,9 +1,9 @@
  body {
-  background-image: url(https://i.pinimg.com/736x/f7/be/bd/f7bebdeabe65ee4ace4cddb234850bd2.jpg);
+  background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQz2C8pzms--mwJFLZ3wCo4dWPPRUn_9BXaVKrSNewdVA&s=10);
   background-size: cover;
   background-repeat: no-repeat; 
   background-attachment: fixed;
-
+    
     transform-origin: 50% 50%;
     transition: none;
     cursor: default;
@@ -13,5 +13,24 @@
     height: 570px;
 }
 h2{
+  color:brown;
+font-size: 25px;
+font-weight: bold;
+}
+.home-btn{
+    display:inline-block;
+    margin-top:20px;
+    padding:10px 20px;
+    background:#8d6e63;
+    color:white;
+    border:none;
+    border-radius:20px;
+    cursor:pointer;
+}
+
+.home-btn:hover{
+    background:#6d4c41;
+}
+h1{
   color:brown;
 }
